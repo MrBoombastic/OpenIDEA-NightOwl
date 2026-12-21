@@ -120,6 +120,34 @@
     "--border-feedback-success": "#b7eb8f",
     "--bg-counter": "#807f8e",
     "--fg-counter": "#ffffff",
-    "--bg-progress-track": "#e0e0e0"
+    "--bg-progress-track": "#e0e0e0",
+    // API 1.21+ (OpenIDEA 0.1.58-0.1.62)
+    "--chart-series-secondary": "#994cc3",
+    "--diff-conflict": "#fbe0dc",
+    "--diff-modified-stripe": "#43698d",
+    "--diff-inserted-stripe": "#447152",
+    "--diff-deleted-stripe": "#656e76",
+    "--diff-conflict-stripe": "#b03435",
+    "--vcs-log-ref-remote": "#994cc3",
+    "--bg-message-dialog": "#ffffff",
+    "--bg-message-dialog-primary": "#2aa298",
+    "--bg-list-match": "#fee6b1",
+    "--fg-list-match": "#000000",
+    "--bg-grid-row-hover": "#e4e4e4",
+    // multi-root VCS repository colours, Light Owl palette
+    "--repo-color-1": "#d6438a",
+    "--repo-color-2": "#2e8b57",
+    "--repo-color-3": "#994cc3",
+    "--repo-color-4": "#c96765",
+    "--repo-color-5": "#2aa298",
+    "--repo-color-6": "#daaa01",
+    "--repo-color-7": "#aa0982",
+    "--repo-color-8": "#bc5454",
+    "--repo-color-9": "#08916a",
+    "--repo-color-10": "#4876d6",
+    "--repo-color-11": "#0c969b",
+    "--repo-color-12": "#de3d35",
+    "--repo-color-13": "#e0af02",
+    "--repo-color-14": "#989fb1"
   }
 }

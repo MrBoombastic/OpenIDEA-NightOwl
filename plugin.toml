@@ -1,11 +1,11 @@
 # OpenIDEA Theme Plugin: Night Owl
 id = "mrboombastic.night-owl"
 name = "Night Owl"
-version = "1.0.2"
+version = "1.1.0"
 description = "A port of Sarah Drasner's acclaimed Night Owl theme, copied directly from IntelliJ IDEA (Material Theme UI)."
 authors = ["MrBoombastic", "Sarah Drasner", "Elior Boukhobza (Mallowigi)"]
 license = "MIT"
-change-notes = "1.0.2 — Syntax colours now match IntelliJ Night Owl / Light Owl: italic built-ins, TODO and attributes, parameter, decorator, docstring, bracket and comma colours fixed, Python method calls and constants plain; plugin icon. 1.0.1 — Night Owl: muted success/warning colours so badges (Signed by, permission risk) are no longer glaring and white text on them is readable. 1.0.0 — Initial release: Night Owl and Light Owl ported from IntelliJ IDEA."
+change-notes = "1.1.0 — Colours for the newer OpenIDEA surfaces (0.1.58+): merge conflicts in diffs and their stripe marks, multi-root repository colours, chart series, message dialog button in the theme accent, list and Find in Files matches, identifier-under-caret stripe marks, Java/Scala type parameters, JSON punctuation, doc comment tags, deprecated and typo marks, Go, shell and Python byte/f-string tokens, rainbow brackets 4–5; no injected-fragment background. 1.0.2 — Syntax colours now match IntelliJ Night Owl / Light Owl: italic built-ins, TODO and attributes, parameter, decorator, docstring, bracket and comma colours fixed, Python method calls and constants plain; plugin icon. 1.0.1 — Night Owl: muted success/warning colours so badges (Signed by, permission risk) are no longer glaring and white text on them is readable. 1.0.0 — Initial release: Night Owl and Light Owl ported from IntelliJ IDEA."
 icon = "icons/icon.svg"
 icon-dark = "icons/icon_dark.svg"
 engines.openidea = "^1.2"

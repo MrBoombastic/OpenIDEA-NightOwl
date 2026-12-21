@@ -120,6 +120,34 @@
     "--border-feedback-success": "#1b4e2f",
     "--bg-counter": "#13344f",
     "--fg-counter": "#d6deeb",
-    "--bg-progress-track": "#122d42"
+    "--bg-progress-track": "#122d42",
+    // API 1.21+ (OpenIDEA 0.1.58-0.1.62)
+    "--chart-series-secondary": "#c792ea",
+    "--diff-conflict": "#4e2727",
+    "--diff-modified-stripe": "#43698d",
+    "--diff-inserted-stripe": "#447152",
+    "--diff-deleted-stripe": "#656e76",
+    "--diff-conflict-stripe": "#b03435",
+    "--vcs-log-ref-remote": "#c792ea",
+    "--bg-message-dialog": "#011627",
+    "--bg-message-dialog-primary": "#7e57c2",
+    "--bg-list-match": "#e2b93d",
+    "--fg-list-match": "#011627",
+    "--bg-grid-row-hover": "#0e293f",
+    // multi-root VCS repository colours, Night Owl palette
+    "--repo-color-1": "#993e55",
+    "--repo-color-2": "#60824a",
+    "--repo-color-3": "#6b4dab",
+    "--repo-color-4": "#88574d",
+    "--repo-color-5": "#468281",
+    "--repo-color-6": "#766d5a",
+    "--repo-color-7": "#78609c",
+    "--repo-color-8": "#807059",
+    "--repo-color-9": "#13824e",
+    "--repo-color-10": "#4e6fa9",
+    "--repo-color-11": "#148074",
+    "--repo-color-12": "#903b40",
+    "--repo-color-13": "#737658",
+    "--repo-color-14": "#5f7e97"
   }
 }
